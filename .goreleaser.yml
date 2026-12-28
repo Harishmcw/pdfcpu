@@ -24,8 +24,6 @@ builds:
       - goos: windows
         goarch: arm
         goarm: 7
-      - goos: windows
-        goarch: arm64
       
 dist: ./dist
 
